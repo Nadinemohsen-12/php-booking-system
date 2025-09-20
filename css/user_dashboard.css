@@ -1,0 +1,96 @@
+  body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: #eef2f5;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+        .user-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .avatar {
+            width: 80px;
+            height: 80px;
+            background: #2c6468ff !important;
+            border-radius: 50%;
+            color: white;
+            font-size: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+        }
+        .user-info h3 {
+            margin: 0;
+            color: #333;
+        }
+        .user-info p {
+            margin: 3px 0;
+            color: #555;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+        thead {
+            background: #2c6468ff !important;
+            color: white;
+        }
+        th, td {
+            padding: 14px;
+            text-align: left;
+        }
+        tbody tr:hover {
+            background: #f8f9fa;
+        }
+        .status {
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .status-confirmed { background: #d4edda; color: #155724; }
+        .status-pending { background: #fff3cd; color: #856404; }
+        .status-cancelled { background: #f8d7da; color: #721c24; }
+        .btn {
+            padding: 6px 14px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .btn-update { background: #28a745; color: white; }
+        .btn-delete { background: #dc3545; color: white; }
+
+
+
+         .edit-booking-form {
+  
+    margin-top: 20px;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.edit-booking-form.visible {
+    display: block; /* show when visible */
+}
+
+.edit-booking-form h3 {
+    margin-top: 0;
+    color: #333;
+}
+
